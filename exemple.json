@@ -1,0 +1,243 @@
+{
+  "Name": "login-page",
+  "CreationDate": "2026-2-27",
+  "Commands": [
+    {
+      "Command": "open",
+      "Target": "https://practicetestautomation.com/practice-test-login/",
+      "Value": "",
+      "Description": ""
+    },
+    {
+      "Command": "click",
+      "Target": "id=username",
+      "Value": "",
+      "Targets": [
+        "id=username",
+        "name=username",
+        "xpath=//*[@id=\"username\"]",
+        "xpath=//input[@id='username']",
+        "xpath=//input",
+        "css=#username"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "type",
+      "Target": "id=username",
+      "Value": "student",
+      "Targets": [
+        "id=username",
+        "name=username",
+        "xpath=//*[@id=\"username\"]",
+        "xpath=//input[@id='username']",
+        "xpath=//input",
+        "css=#username"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "click",
+      "Target": "id=password",
+      "Value": "",
+      "Targets": [
+        "id=password",
+        "name=password",
+        "xpath=//*[@id=\"password\"]",
+        "xpath=//input[@id='password']",
+        "xpath=//div[2]/input",
+        "css=#password"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "type",
+      "Target": "id=password",
+      "Value": "Password123",
+      "Targets": [
+        "id=password",
+        "name=password",
+        "xpath=//*[@id=\"password\"]",
+        "xpath=//input[@id='password']",
+        "xpath=//div[2]/input",
+        "css=#password"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "click",
+      "Target": "id=submit",
+      "Value": "",
+      "Targets": [
+        "id=submit",
+        "xpath=//*[@id=\"submit\"]",
+        "xpath=//button[@id='submit']",
+        "xpath=//section/div/button",
+        "css=#submit"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "clickAndWait",
+      "Target": "linkText=Log out",
+      "Value": "",
+      "Targets": [
+        "linkText=Log out",
+        "xpath=//*[@id=\"loop-container\"]/div/article/div[2]/div/div/div/a",
+        "xpath=//div[2]/div/div/div/a",
+        "css=#loop-container > div > article > div.post-content > div > div > div > a"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "clickAndWait",
+      "Target": "linkText=Home",
+      "Value": "",
+      "Targets": [
+        "linkText=Home",
+        "xpath=//*[@id=\"menu-item-43\"]/a",
+        "xpath=//li/a",
+        "css=#menu-item-43 > a"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "clickAndWait",
+      "Target": "linkText=Contact",
+      "Value": "",
+      "Targets": [
+        "linkText=Contact",
+        "xpath=//*[@id=\"menu-item-18\"]/a",
+        "xpath=//li[5]/a",
+        "css=#menu-item-18 > a"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "click",
+      "Target": "id=wpforms-161-field_0",
+      "Value": "",
+      "Targets": [
+        "id=wpforms-161-field_0",
+        "name=wpforms[fields][0][first]",
+        "xpath=//*[@id=\"wpforms-161-field_0\"]",
+        "xpath=//input[@id='wpforms-161-field_0']",
+        "xpath=//input",
+        "css=#wpforms-161-field_0"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "type",
+      "Target": "id=wpforms-161-field_0",
+      "Value": "Nicolas",
+      "Targets": [
+        "id=wpforms-161-field_0",
+        "name=wpforms[fields][0][first]",
+        "xpath=//*[@id=\"wpforms-161-field_0\"]",
+        "xpath=//input[@id='wpforms-161-field_0']",
+        "xpath=//input",
+        "css=#wpforms-161-field_0"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "click",
+      "Target": "id=wpforms-161-field_0-last",
+      "Value": "",
+      "Targets": [
+        "id=wpforms-161-field_0-last",
+        "name=wpforms[fields][0][last]",
+        "xpath=//*[@id=\"wpforms-161-field_0-last\"]",
+        "xpath=//input[@id='wpforms-161-field_0-last']",
+        "xpath=//div[2]/input",
+        "css=#wpforms-161-field_0-last"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "type",
+      "Target": "id=wpforms-161-field_0-last",
+      "Value": "Nike",
+      "Targets": [
+        "id=wpforms-161-field_0-last",
+        "name=wpforms[fields][0][last]",
+        "xpath=//*[@id=\"wpforms-161-field_0-last\"]",
+        "xpath=//input[@id='wpforms-161-field_0-last']",
+        "xpath=//div[2]/input",
+        "css=#wpforms-161-field_0-last"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "click",
+      "Target": "id=wpforms-161-field_1",
+      "Value": "",
+      "Targets": [
+        "id=wpforms-161-field_1",
+        "name=wpforms[fields][1]",
+        "xpath=//*[@id=\"wpforms-161-field_1\"]",
+        "xpath=//input[@id='wpforms-161-field_1']",
+        "xpath=//form/div/div[2]/input",
+        "css=#wpforms-161-field_1"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "type",
+      "Target": "id=wpforms-161-field_1",
+      "Value": "test@test.com",
+      "Targets": [
+        "id=wpforms-161-field_1",
+        "name=wpforms[fields][1]",
+        "xpath=//*[@id=\"wpforms-161-field_1\"]",
+        "xpath=//input[@id='wpforms-161-field_1']",
+        "xpath=//form/div/div[2]/input",
+        "css=#wpforms-161-field_1"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "click",
+      "Target": "id=wpforms-161-field_2",
+      "Value": "",
+      "Targets": [
+        "id=wpforms-161-field_2",
+        "name=wpforms[fields][2]",
+        "xpath=//*[@id=\"wpforms-161-field_2\"]",
+        "xpath=//textarea[@id='wpforms-161-field_2']",
+        "xpath=//textarea",
+        "css=#wpforms-161-field_2"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "type",
+      "Target": "id=wpforms-161-field_2",
+      "Value": "this is a test bibou",
+      "Targets": [
+        "id=wpforms-161-field_2",
+        "name=wpforms[fields][2]",
+        "xpath=//*[@id=\"wpforms-161-field_2\"]",
+        "xpath=//textarea[@id='wpforms-161-field_2']",
+        "xpath=//textarea",
+        "css=#wpforms-161-field_2"
+      ],
+      "Description": ""
+    },
+    {
+      "Command": "clickAndWait",
+      "Target": "id=wpforms-submit-161",
+      "Value": "",
+      "Targets": [
+        "id=wpforms-submit-161",
+        "name=wpforms[submit]",
+        "xpath=//*[@id=\"wpforms-submit-161\"]",
+        "xpath=//button[@id='wpforms-submit-161']",
+        "xpath=//div[4]/button",
+        "css=#wpforms-submit-161"
+      ],
+      "Description": ""
+    }
+  ]
+}
